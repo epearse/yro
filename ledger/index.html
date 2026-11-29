@@ -602,7 +602,7 @@ nav.contents a:hover{color:var(--accent);border-color:var(--accent)}
         <div class="kpis">
           <div class="kpi"><div class="lab">Net annual result, consolidated</div><div class="val" id="k-net">—</div><div class="sub" id="k-net-sub"></div></div>
           <div class="kpi"><div class="lab">Summer as % of fall FTES</div><div class="val" id="k-sum">—</div><div class="sub" id="k-sum-sub"></div></div>
-          <div class="kpi"><div class="lab">New summer-obligated hires</div><div class="val" id="k-hires">—</div><div class="sub" id="k-hires-sub"></div></div>
+          <div class="kpi"><div class="lab">New tenure-track hires required</div><div class="val" id="k-hires">—</div><div class="sub" id="k-hires-sub"></div></div>
           <div class="kpi"><div class="lab">Added graduates per year</div><div class="val" id="k-grads">—</div><div class="sub" id="k-grads-sub"></div></div>
         </div>
         <div class="card" id="flagscard">
@@ -1610,7 +1610,7 @@ function update(){
   $("k-sum").textContent = (m.summerPct*100).toFixed(0)+"%";
   $("k-sum-sub").textContent = `${n0(m.summerF)} summer FTES vs. ${n0(m.fallF)} in fall. UC ≈20%; CSU 2015: 2%; statute: 40%.`;
   $("k-hires").textContent = n0(m.hires);
-  $("k-hires-sub").textContent = `${n0(m.volUsed)} volunteer FTEF-terms, ${n0(m.lecS)} lecturer summer FTEF; ${n0(m.needS)} FTEF-terms needed beyond today's summer.`;
+  $("k-hires-sub").textContent = `Also requires hiring ${n0(m.lecS)} lecturers with summer obligation. Assumes ${p.v}% existing faculty volunteer to teach summer.`;
   const kg=$("k-grads"); kg.textContent=(m.dG>=0?"+":"−")+n0(Math.abs(m.dG)); kg.className="val";
   $("k-grads-sub").textContent = `≈${n0(4*m.dG)} more graduates over four years; ${n0(m.G)} per year vs. ${n0(m.G0)} today.` + (m.extraYears>0||m.lostFirstYear>0? ` Calendar effects: +${m.extraYears.toFixed(2)} yr per graduate, ${n0(m.lostFirstYear)} lost to first-year attrition.`:"") + (m.lostFS>0? ` Fall–Summer first year: ${n0(m.lostFS)} lost.`:"");
   // flags

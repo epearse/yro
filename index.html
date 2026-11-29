@@ -751,29 +751,20 @@ svg .fgtext{fill:var(--fg)}
 <div class="callout swap">
 <p class="mono" data-t="PB-006" style="margin-bottom:10px">Why growth does not entirely pay for the summer</p>
 <p data-t="PB-007" style="margin-top:0">At the 25,000 cap, fall and spring are full. To seat one new student, two existing students have to give up a regular term and take summer instead. <b>For each pair of students that enters a summer term, only one brings new revenue but both contribute to summer instructional costs and overhead.</b> What that one is worth after teaching and serving all three is uncertain, and may not always be positive.</p>
-<div aria-label="Diagram: before, students A and B each occupy fall and spring and a new student has no seat; after, A takes fall and summer, B takes spring and summer, and the new student takes the fall and spring seats they gave up. Two summer seats are taught for one new tuition." class="fig" style="margin-top:14px">
-<svg role="img" viewbox="0 0 760 226">
-<text data-t="PB-008" x="20" y="18">BEFORE · CAMPUS FULL</text>
-<text data-t="PB-009" x="400" y="18">AFTER · ONE NEW STUDENT ADMITTED</text>
-<g font-size="10">
-<text data-t="PB-010" text-anchor="middle" x="135" y="44">FALL</text><text data-t="PB-011" text-anchor="middle" x="195" y="44">SPRING</text><text data-t="PB-012" text-anchor="middle" x="255" y="44">SUMMER</text>
-<text data-t="PB-013" text-anchor="middle" x="515" y="44">FALL</text><text data-t="PB-014" text-anchor="middle" x="575" y="44">SPRING</text><text data-t="PB-015" text-anchor="middle" x="635" y="44">SUMMER</text>
-</g>
-<!-- before -->
-<text class="fgtext" data-t="PB-016" x="20" y="74">STUDENT A</text><rect class="fgfill" height="26" opacity=".85" width="50" x="110" y="56"></rect><rect class="fgfill" height="26" opacity=".85" width="50" x="170" y="56"></rect><rect class="lin" height="26" stroke-dasharray="3 3" width="50" x="230" y="56"></rect>
-<text data-t="PB-017" style="fill:var(--peer)" x="20" y="114">STUDENT B</text><rect class="peerfill" height="26" width="50" x="110" y="96"></rect><rect class="peerfill" height="26" width="50" x="170" y="96"></rect><rect class="lin" height="26" stroke-dasharray="3 3" width="50" x="230" y="96"></rect>
-<text class="redtext" data-t="PB-018" x="20" y="154">NEW STUDENT</text><text class="redtext" data-t="PB-019" font-size="10" x="110" y="154">NO SEAT · TURNED AWAY</text>
-<!-- arrow -->
-<path class="fgline" d="M310 110 L372 110" stroke-width="1.5"></path><path class="fgfill" d="M372 104 L384 110 L372 116 Z"></path>
-<!-- after -->
-<text class="fgtext" data-t="PB-020" x="400" y="74">STUDENT A</text><rect class="fgfill" height="26" opacity=".85" width="50" x="490" y="56"></rect><rect class="lin" height="26" stroke-dasharray="3 3" width="50" x="550" y="56"></rect><rect class="fgfill" height="26" opacity=".85" width="50" x="610" y="56"></rect>
-<text data-t="PB-021" style="fill:var(--peer)" x="400" y="114">STUDENT B</text><rect class="lin" height="26" stroke-dasharray="3 3" width="50" x="490" y="96"></rect><rect class="peerfill" height="26" width="50" x="550" y="96"></rect><rect class="peerfill" height="26" width="50" x="610" y="96"></rect>
-<text class="redtext" data-t="PB-022" x="400" y="154">NEW STUDENT</text><rect class="cpfill" height="26" width="50" x="490" y="136"></rect><rect class="cpfill" height="26" width="50" x="550" y="136"></rect><rect class="lin" height="26" stroke-dasharray="3 3" width="50" x="610" y="136"></rect>
-<!-- tallies -->
+<div aria-label="Diagram. Before: existing students fill fall and spring; a new summer-track student takes spring and summer, which puts spring over capacity. After: one existing student moves from spring to summer, so spring is back at capacity and summer now holds two students. Two summer seats are taught for one new tuition." class="fig" style="margin-top:14px">
+<svg role="img" viewbox="0 0 760 262">
+<text data-t="PB-008" x="0" y="16">BEFORE · ONE NEW STUDENT ADMITTED</text>
+<text data-t="PB-009" x="420" y="16">AFTER · AN EXISTING STUDENT MOVES TO SUMMER</text>
+<rect x="173" y="26" width="86" height="170" rx="10" style="fill:var(--bg-3);stroke:var(--cp);stroke-width:1.2"></rect>
+<text font-size="10" text-anchor="middle" x="136" y="42">FALL</text><text font-size="10" text-anchor="middle" x="216" y="42">SPRING</text><text font-size="10" text-anchor="middle" x="296" y="42">SUMMER</text><text style="fill:var(--peer)" x="0" y="100">EXISTING</text><text style="fill:var(--peer)" x="0" y="114">STUDENTS</text><text class="redtext" x="0" y="180">NEW SUMMER</text><text class="redtext" x="0" y="194">STUDENT</text><rect class="peerfill" x="100" y="50" width="72" height="110"></rect><rect class="peerfill" x="180" y="50" width="72" height="110"></rect><rect style="fill:none;stroke:var(--peer);stroke-width:1.2;stroke-dasharray:4 3" x="260" y="50" width="72" height="110"></rect><rect class="hollow" x="100" y="172" width="72" height="14"></rect><rect class="cpfill" x="180" y="172" width="72" height="14"></rect><rect class="cpfill" x="260" y="172" width="72" height="14"></rect>
+<text class="redtext" font-size="10" text-anchor="middle" x="216" y="212">OVER CAPACITY</text>
+<path class="fgline" d="M352 110 L392 110" stroke-width="1.5"></path><path class="fgfill" d="M392 104 L404 110 L392 116 Z"></path>
+<text font-size="10" text-anchor="middle" x="556" y="42">FALL</text><text font-size="10" text-anchor="middle" x="636" y="42">SPRING</text><text font-size="10" text-anchor="middle" x="716" y="42">SUMMER</text><text style="fill:var(--peer)" x="420" y="100">EXISTING</text><text style="fill:var(--peer)" x="420" y="114">STUDENTS</text><text class="redtext" x="420" y="180">NEW SUMMER</text><text class="redtext" x="420" y="194">STUDENT</text><rect class="peerfill" x="520" y="50" width="72" height="110"></rect><rect class="peerfill" x="600" y="50" width="72" height="96"></rect><rect style="fill:none;stroke:var(--peer);stroke-width:1.2;stroke-dasharray:4 3" x="600" y="146" width="72" height="14"></rect><rect style="fill:none;stroke:var(--peer);stroke-width:1.2;stroke-dasharray:4 3" x="680" y="50" width="72" height="96"></rect><rect class="peerfill" x="680" y="146" width="72" height="14"></rect><rect class="hollow" x="520" y="172" width="72" height="14"></rect><rect class="cpfill" x="600" y="172" width="72" height="14"></rect><rect class="cpfill" x="680" y="172" width="72" height="14"></rect>
+<text font-size="10" text-anchor="middle" x="636" y="212">AT CAPACITY</text>
 <g font-size="9">
-<text class="redtext" data-t="PB-023" x="400" y="188">NEW REVENUE: 1 NEW TUITION · (NET AFTER COSTS UNCERTAIN)</text>
-<text data-t="PB-024" x="400" y="202">NEW COSTS: 2 SUMMER SEATS TO TEACH</text>
-<text class="redtext" x="400" y="216">NET (PROFIT): MAY NOT BE POSITIVE</text>
+<text class="redtext" data-t="PB-023" x="420" y="232">NEW REVENUE: 1 NEW TUITION</text>
+<text data-t="PB-024" x="420" y="245">NEW COSTS: 2 SUMMER SEATS TO TEACH</text>
+<text class="redtext" x="420" y="258">NET: MAY NOT BE POSITIVE</text>
 </g>
 </svg>
 </div>
